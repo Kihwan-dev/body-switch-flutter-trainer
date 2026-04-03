@@ -1,3 +1,4 @@
+import "dart:async";
 import "dart:io";
 
 import "package:body_switch_flutter_trainer/core/presentation/widgets/bs_top_bar.dart";
@@ -380,11 +381,9 @@ class _FaceCameraPageState extends ConsumerState<FaceCameraPage> {
 
   @override
   void dispose() {
-    () async {
-      await _stopStreamIfNeeded();
-      await _controller?.dispose();
-      await _faceDetector.close();
-    }();
+    unawaited(_stopStreamIfNeeded());
+    unawaited(_controller?.dispose() ?? Future.value());
+    unawaited(_faceDetector.close());
 
     if (!_returned) {
       final path = _capturedFile?.path;

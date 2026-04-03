@@ -243,7 +243,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: '/notification',
         name: 'notification',
-        builder: (context, state) => NotificationPage(),
+        builder: (context, state) => const NotificationPage(),
       ),
 
       // Face Authentication
