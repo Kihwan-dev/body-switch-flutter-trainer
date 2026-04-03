@@ -1,0 +1,16 @@
+<svg width="280" height="350" viewBox="0 0 280 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 좌상단 코너 -->
+  <path d="M5 50 L5 20 Q5 5 20 5 L50 5" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- 우상단 코너 -->
+  <path d="M230 5 L260 5 Q275 5 275 20 L275 50" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- 좌하단 코너 -->
+  <path d="M5 300 L5 330 Q5 345 20 345 L50 345" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- 우하단 코너 -->
+  <path d="M230 345 L260 345 Q275 345 275 330 L275 300" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- 얼굴 타원 가이드 (점선 효과) -->
+  <path d="M140 40 Q220 40 220 175 Q220 310 140 310 Q60 310 60 175 Q60 40 140 40" stroke="#80FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
